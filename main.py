@@ -7,7 +7,8 @@ def decide_winner(user, computer):
         return "tie"
     if (user == "rock" and computer == "scissors") or \
        (user == "paper" and computer == "rock") or \
-       (user == "scissors" and computer == "paper"):
+       (user == "scissors" and computer == "paper") or \
+        (user == "bomb" and computer == "rock"):
         return "user"
     return "computer"
 
